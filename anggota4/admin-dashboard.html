@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Admin</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <aside class="sidebar">
+        <h2>Admin Toko</h2>
+
+        <nav>
+            <a href="admin-dashboard.html" class="active">Dashboard</a>
+            <a href="admin-produk.html">Kelola Produk</a>
+            <a href="admin-pesanan.html">Kelola Pesanan</a>
+            <a href="kontak.html">Kontak / Bantuan</a>
+            <a href="tentang.html">Tentang Kami</a>
+        </nav>
+    </aside>
+
+    <main class="main">
+
+        <header class="header">
+            <div>
+                <h1>Dashboard Admin</h1>
+                <p>Selamat datang di panel admin toko online.</p>
+            </div>
+        </header>
+
+        <section class="cards">
+
+            <div class="card">
+                <h3>Total Produk</h3>
+                <p id="totalProduk">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Total Pesanan</h3>
+                <p id="totalPesanan">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Menunggu Konfirmasi</h3>
+                <p id="pesananMenunggu">0</p>
+            </div>
+
+        </section>
+
+        <section class="content">
+            <h2>Informasi Admin</h2>
+            <p>
+                Gunakan menu di sebelah kiri untuk mengelola
+                produk dan pesanan pelanggan.
+            </p>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
